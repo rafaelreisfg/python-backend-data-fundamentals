@@ -1,2 +1,4 @@
 *.html linguist-vendored
+*.HTML linguist-vendored
 *.tex linguist-vendored
+*.TEX linguist-vendored
