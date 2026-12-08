@@ -1,4 +1,4 @@
-#Declaração de variáveis
+#Declaração de variáveis python
 
 nome = input('Digite o nome: ').strip().title() # strip() -> cancela espaços. title() -> deixa as primeiras letras maísculas.
 idade = int(input('Digite a idade: '))
