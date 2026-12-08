@@ -15,5 +15,7 @@ Structured codebase covering core Python programming, Object-Oriented Programmin
 | **07. Web Development (Flask)** | `parte07_flask` | Routing, templates, HTTP methods, web application structure |
 | **Practice & Exercises** | `atividades` | Applied coding challenges and practical implementations |
 
+-
+
 ## 🛠️ Tech Stack
 `Python 3` · `Flask` · `Pandas` · `Jupyter Notebook` · `OOP` · `Git`
