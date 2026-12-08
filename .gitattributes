@@ -1,4 +1,7 @@
-*.html linguist-vendored
-*.HTML linguist-vendored
-*.tex linguist-vendored
-*.TEX linguist-vendored
+*.html linguist-detectable=false
+*.htm linguist-detectable=false
+*.css linguist-detectable=false
+*.js linguist-detectable=false
+*.tex linguist-detectable=false
+*.latex linguist-detectable=false
+*.md linguist-detectable=false
